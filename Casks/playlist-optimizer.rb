@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "playlist-optimizer" do
-  version "0.2.0-preview.17"
-  sha256 "23a5d6f34ea098811c01d783be45f8e3037d2bbf8302cca07cc48e642999f878"
+  version "0.2.0-preview.20"
+  sha256 "bb0498b44fd9864ba0eaf4cde2522774d96df9da571a034ced7a21d9d96a6996"
 
   url "https://github.com/discolotus/spotify-playlist-optimizer/releases/download/v#{version}/Flowset-#{version}-arm64.zip"
   name "Flowset"
